@@ -1,0 +1,4 @@
+__pycache__/
+chrome_langchain_db/
+.env
+.DS_Store
